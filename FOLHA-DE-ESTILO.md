@@ -183,11 +183,11 @@ if(doorSide.compare ( "DOWN" )  == 0){
 ### 4. Cabeçalho
 
 **4.1** Todos os arquivos precisam de cabeçalho.
-**4.2** Deve ser escrito nas primeiras linhas de cada classe
-**4.3** O cabeçalho deve conter o objetivo da classe , date e autor da ultima alteração
- The header should contain objective of the class, date and author of the last modification.
 
-    //bom exemplo
+**4.2** Deve ser escrito nas primeiras linhas de cada classe
+
+**4.3** O cabeçalho deve conter o objetivo da classe , date e autor da ultima alteração
+     //bom exemplo
     
     // Objective: Main class application.
      //Author : Barry Oda
