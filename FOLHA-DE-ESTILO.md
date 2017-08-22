@@ -187,8 +187,8 @@ if(doorSide.compare ( "DOWN" )  == 0){
 **4.2** Deve ser escrito nas primeiras linhas de cada classe
 
 **4.3** O cabeçalho deve conter o objetivo da classe , date e autor da ultima alteração
-     //bom exemplo
-    
+
+     //bom exemplo    
     // Objective: Main class application.
      //Author : Barry Oda
     // Date : 05/08/2017
