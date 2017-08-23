@@ -33,11 +33,19 @@ const double pi = 3.14159;
     private List<Tile> findConnectionStep(List<Tile> visited, Tile endPoint)
 
     //exemplo ruim
-    private boolean connected(Player begin)
+    private boolean conneceted(Player begin)
 
-```
+ ```
 ### 2.Formatação
-
+**1.4** O nome de variavies  deve representar o que ela faz usando um Verbo e sobre que entidade ela faz.
+exemplo  bom 
+ uma variavel para contar  pessoas deve se chamar cont_pessoa. 
+ exemplo ruim   er mais de um nome a 
+  cont neste caso a variável não representa sobre quem ela atua. 
+** uma variável pode ter mais de um nome a depender do contexto, uma mudanca no contexto pode fazer com que ela mude seu nome. 
+**1.5** O nome de classes  deve representar que classe ela representa no mundo real. 
+por  exemplo uma classe para pessoa.
+Pessoa.  
 **2.1** Use TAB (4 espaços) para identar.
 
 ``` C++
