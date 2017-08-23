@@ -65,7 +65,23 @@ int main()  {
 } 
 return 0;
  }
+**2.2** paranteses 
+  os parenteses devem ser um na frente do metódo outro identado com  o primeiro.
+``` 
+// bom exemplo 
+ int main(){
+           ...
+           }  
+// exemplo ruim 
+ ```
+int main (){
+         ...
+   vaquinha(x){
+           ...
+           }
     //exemplo ruim
+
+```
     int main()  {
  if (a == b)  {
  cout << "They\'re equal!" << endl; 
