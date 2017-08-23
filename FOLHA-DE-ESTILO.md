@@ -166,7 +166,8 @@ if(doorSide.compare ( "DOWN" )  == 0){
 #### 3. Comentários
 
 **3.1** Comentários devem começar com letra maiúscula e terminar com ponto final 
-    //bom exemplo
+  e representar a partir dos agentes do mundo real uma  explicação do por que aquele método ou classe esta sendo utilizado. 
+     //bom exemplo
     //This method verify the player's move.
 
     //exemplo ruim
