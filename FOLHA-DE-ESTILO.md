@@ -10,7 +10,7 @@ Este documento é uma lista de convenções de código para serem usado no proje
 
 //bom exemplo
 	side = doorSide;
-   //exemplo ruim
+//exemplo ruim
 	door_effect = new Audio("assets/sounds/DOOR.wav", "EFFECT", 90);
 ```
 
@@ -40,19 +40,18 @@ const double pi = 3.14159;
 exemplo  bom 
  
 ```
- //exemplo bom
- uma variável para contar  pessoas
-exemplo  cont_pessoa. 
+//exemplo bom
+  
+  uma variável para contar  pessoas
+  exemplo  cont_pessoa. 
 
-  //exemplo ruim   ter mais de um nome a 
-  cont neste caso a variável não representa sobre quem ela atua. 
 ```
-** uma variável pode ter mais de um nome a depender do contexto, uma mudanca no contexto pode fazer com que ela mude seu nome. 
 **1.5** O nome de classes  deve representar que classe ela representa no mundo real. 
-por
+
 ```
-  exemplo uma classe para pessoa.
-Pessoa.  
+por exemplo uma classe para pessoa:
+  Pessoa.  
+
 ```
 ### 2.Formatação
 **2.1** Use 4 espaços para identar.
@@ -62,16 +61,19 @@ Pessoa.
 int main()  {
  if (a == b)  {
  cout << "They\'re equal!" << endl; 
-} 
-return 0;
- }
-**2.2** paranteses 
-  os parenteses devem ser um na frente do metódo outro identado com  o primeiro.
+ } 
+ return 0;
+}
+
 ``` 
+**2.2** Os parenteses devem ser um na frente do metódo outro identado com  o primeiro.
+
+``` C++
+  
 // bom exemplo 
- int main(){
+ int main() {
            ...
-           }  
+ }  
 // exemplo ruim 
  
    int main (){
@@ -79,46 +81,48 @@ return 0;
    vaquinha(x){
            ...
            }
-    //exemplo ruim
+//exemplo ruim
+
+ int main() {
+   if (a == b){
+   cout << "They\'re equal!" << endl; 
+ } 
+ return 0;
+}
 
 ```
-    int main()  {
- if (a == b)  {
- cout << "They\'re equal!" << endl; 
-} 
-return 0;
- }
 
-```
-
-**2.2**Linhas devem conter menos que 100 caracteres.
+**2.3**Linhas devem conter menos que 100 caracteres.
 
 ``` C++
 
-    //bom exemplo
-if(CollisionManager::instance.verifyCollisionWithGuards(this)){
-setEnabled(false);
+//bom exemplo
+
+if(CollisionManager::instance.verifyCollisionWithGuards(this)) {
+      setEnabled(false);
 }
 
-    //exemplo ruim
+//exemplo ruim
+
 FinishPoint* finishPoint =FinishPoint*)CollisionManager::instance.verifyCollisionWithFinishPoints(this);
 ```
 
 **2.4** A chave de abertura deve ficar em frente dos parâmetros, loops ou condicionais (um espaço), e os fechamentos de chave devem estar na linha abaixo do código.
 
 ```C++
+//bom exemplo
 
-    //bom exemplo
 if(finishPoint != NULL) {
     	if(finishPoint->getAlienNames().find("V") != std::string::npos) {   
-inPosition = True;
+             inPosition = True;
+        }
 }
- }
-    //exemplo ruim
+//exemplo ruim
+
 if(finishPoint != NULL) 
 {
     	if(finishPoint->getAlienNames().find("V") != std::string::npos)
- {   
+{   
 inPosition = True;
 } }
 
