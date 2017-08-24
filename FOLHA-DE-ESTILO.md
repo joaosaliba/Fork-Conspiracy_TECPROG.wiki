@@ -73,8 +73,8 @@ return 0;
            ...
            }  
 // exemplo ruim 
- ```
-int main (){
+ 
+   int main (){
          ...
    vaquinha(x){
            ...
@@ -90,15 +90,6 @@ return 0;
  }
 
 ```
-
-
-
-
-
-
-
-
-
 
 **2.2**Linhas devem conter menos que 100 caracteres.
 
