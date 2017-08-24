@@ -55,7 +55,7 @@ por
 Pessoa.  
 ```
 ### 2.Formatação
-**2.1** Use TAB (4 espaços) para identar.
+**2.1** Use 4 espaços para identar.
 
 ``` C++
     //bom exemplo
