@@ -1,10 +1,13 @@
-### Folha de Estilo 
+## Folha de Estilo 
 
-Este documento é uma lista de convenções de código para serem usado no projeto Conspiracy.
+### 1. Objetivo
+Este documento tem como objetivo deixar explicito como o projeto Conspiracy deve ser programado. 
 
+### 2. Como deve ser feito
+No projeto será utilizada a linguagem c++. Como uma boa prática de programação todos os métodos, marcadores, variáveis, classes, constantes, exceções, coleções, nomenclatura, sintaxe e os comentários devem seguir o idioma padrão da linguagem, neste caso o inglês. 
 
-### 1. Nomeação 
-**1.1** Use camelCase para os nomes de variáveis, objetos , métodos e parâmetros.
+### 3. Nomenclatura 
+**3.1** Use camelCase para os nomes de variáveis, objetos , métodos e parâmetros.
 
 ``` C++
 
@@ -14,7 +17,7 @@ Este documento é uma lista de convenções de código para serem usado no proje
 	door_effect = new Audio("assets/sounds/DOOR.wav", "EFFECT", 90);
 ```
 
-**1.2** Use SCREAMING_SNAKE_CASE para nomes de constantes;
+**3.2** Use SCREAMING_SNAKE_CASE para nomes de constantes;
 
 ``` C++
 
@@ -25,7 +28,7 @@ const double pi = 3.14159;
 
 
 ```
-**1.3** O nome do métodos deve representar o que ele faz usando um Verbo.
+**3.3** O nome do métodos deve representar o que ele faz usando um Verbo.
 
 ``` C++
 
@@ -36,7 +39,7 @@ const double pi = 3.14159;
     private boolean conneceted(Player begin)
 
  ```
-**1.4** O nome de variavies  deve representar o que ela faz usando um Verbo e sobre que entidade ela faz.
+**3.4** O nome de variavies  deve representar o que ela faz usando um Verbo e sobre que entidade ela faz.
 exemplo  bom 
  
 ```
@@ -46,15 +49,15 @@ exemplo  bom
   exemplo  cont_pessoa. 
 
 ```
-**1.5** O nome de classes  deve representar que classe ela representa no mundo real. 
+**3.5** O nome de classes  deve representar que classe ela representa no mundo real. 
 
 ```
 por exemplo uma classe para pessoa:
   Pessoa.  
 
 ```
-### 2.Formatação
-**2.1** Use 4 espaços para identar.
+### 4.Formatação
+**4.1** Use 4 espaços para identar.
 
 ``` C++
     //bom exemplo
@@ -66,7 +69,7 @@ int main()  {
 }
 
 ``` 
-**2.2** Os parenteses devem ser um na frente do metódo outro identado com  o primeiro.
+**4.2** Os parenteses devem ser um na frente do metódo outro identado com  o primeiro.
 
 ``` C++
   
@@ -92,7 +95,7 @@ int main()  {
 
 ```
 
-**2.3**Linhas devem conter menos que 100 caracteres.
+**4.3**Linhas devem conter menos que 100 caracteres.
 
 ``` C++
 
@@ -107,7 +110,7 @@ if(CollisionManager::instance.verifyCollisionWithGuards(this)) {
 FinishPoint* finishPoint =FinishPoint*)CollisionManager::instance.verifyCollisionWithFinishPoints(this);
 ```
 
-**2.4** A chave de abertura deve ficar em frente dos parâmetros, loops ou condicionais (um espaço), e os fechamentos de chave devem estar na linha abaixo do código.
+**4.4** A chave de abertura deve ficar em frente dos parâmetros, loops ou condicionais (um espaço), e os fechamentos de chave devem estar na linha abaixo do código.
 
 ```C++
 //bom exemplo
@@ -128,7 +131,7 @@ inPosition = True;
 
 ```
 
-**2.5** Em Loops deve haver um espaço depois do ponto e vírgula
+**4.5** Em Loops deve haver um espaço depois do ponto e vírgula
 
 ```C++
 
@@ -144,7 +147,7 @@ inPosition = True;
 
 ```
 
-**2.6** Usa espaços em volta dos operadores e comparadores = , : e ?.
+**4.6** Usa espaços em volta dos operadores e comparadores = , : e ?.
  Use spaces around operators, comparators, = , : and ?.
 
 ``` C++
@@ -158,7 +161,7 @@ inPosition = True;
 
 ```
 
-**2.7** Não use espaços antes dos símbolos , )]  e nem depois dos símbolos ([.
+**4.7** Não use espaços antes dos símbolos , )]  e nem depois dos símbolos ([.
 
 ``` C++
 
@@ -174,9 +177,9 @@ if(doorSide.compare ( "DOWN" )  == 0){
 
 ```
 
-#### 3. Comentários
+### 5. Comentários
 
-**3.1** Comentários devem começar com letra maiúscula e terminar com ponto final 
+**5.1** Comentários devem começar com letra maiúscula e terminar com ponto final 
   e representar a partir dos agentes do mundo real uma  explicação do por que aquele método ou classe esta sendo utilizado. 
      //bom exemplo
     //This method verify the player's move.
@@ -184,14 +187,14 @@ if(doorSide.compare ( "DOWN" )  == 0){
     //exemplo ruim
     //this method verify the player's move
 
-**3.2**  Deve ter um espaço entre o  começo da frase e o símbolos de comentário
+**5.2**  Deve ter um espaço entre o  começo da frase e o símbolos de comentário
     //bom exemplo
     // This method starts the game.
 
     //exemplo ruim
     //This method starts the game.
 
-3.3 Comentários de uma linha devem começar com: "//".
+**5.3** Comentários de uma linha devem começar com: "//".
 
     //bom exemplo
     // This method verify the player's points.
@@ -199,7 +202,7 @@ if(doorSide.compare ( "DOWN" )  == 0){
     //exemplo ruim
     /* This method verify the player's points.*/
 
-3.4 Comentários de duas ou mais linhas devem começar com: "/*" e terminar com: "*/"
+**5.4** Comentários de duas ou mais linhas devem começar com: "/*" e terminar com: "*/"
 
     //bom exemplo
     /* This method checks if the player died,
@@ -209,13 +212,13 @@ if(doorSide.compare ( "DOWN" )  == 0){
     // This method checks if the player died,
     // and returns the number of remaining lives.
 
-### 4. Cabeçalho
+### 6. Cabeçalho
 
-**4.1** Todos os arquivos precisam de cabeçalho.
+**6.1** Todos os arquivos precisam de cabeçalho.
 
-**4.2** Deve ser escrito nas primeiras linhas de cada classe
+**6.2** Deve ser escrito nas primeiras linhas de cada classe
 
-**4.3** O cabeçalho deve conter o objetivo da classe , date e autor da ultima alteração
+**6.3** O cabeçalho deve conter o objetivo da classe , date e autor da ultima alteração
 
      //bom exemplo    
     // Objective: Main class application.
