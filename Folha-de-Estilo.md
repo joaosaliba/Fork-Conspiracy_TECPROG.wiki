@@ -1,5 +1,3 @@
-## Folha de Estilo 
-
 ### 1. Objetivo
 Este documento tem como objetivo deixar explicito como o projeto Conspiracy deve ser programado. 
 
