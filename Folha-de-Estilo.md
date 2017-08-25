@@ -5,14 +5,14 @@ Este documento tem como objetivo deixar explicito como o projeto Conspiracy deve
 No projeto será utilizada a linguagem c++. Como uma boa prática de programação todos os métodos, marcadores, variáveis, classes, constantes, exceções, coleções, nomenclatura, sintaxe e os comentários devem seguir o idioma padrão da linguagem, neste caso o inglês. 
 
 ### 3. Nomenclatura 
-**3.1** Use camelCase para os nomes de variáveis, objetos , métodos e parâmetros.
+**3.1** Use snake_case para os nomes de variáveis, objetos , métodos e parâmetros.
 
 ``` C++
 
 //bom exemplo
-	side = doorSide;
+	side = door_side;
 //exemplo ruim
-	door_effect = new Audio("assets/sounds/DOOR.wav", "EFFECT", 90);
+	doorEffect = new Audio("assets/sounds/DOOR.wav", "EFFECT", 90);
 ```
 
 **3.2** Use SCREAMING_SNAKE_CASE para nomes de constantes;
