@@ -1,5 +1,5 @@
 ### 1. Objetivo
-Este documento tem como objetivo deixar explicito como o projeto Conspiracy deve ser programado. 
+Este documento tem como objetivo deixar explicito como o projeto Conspiracy deve ser programado,as técnicas, padrões e estilo a serem usados. 
 
 ### 2. Como deve ser feito
 No projeto será utilizada a linguagem c++. Como uma boa prática de programação todos os métodos, marcadores, variáveis, classes, constantes, exceções, coleções, nomenclatura, sintaxe e os comentários devem seguir o idioma padrão da linguagem, neste caso o inglês. 
