@@ -44,18 +44,18 @@ exemplo  bom
 //exemplo bom
   
   uma variável para contar  pessoas
-  exemplo  cont_pessoa. 
+  exemplo  cont_person. 
 
 ```
 **3.5** O nome de classes  deve representar que classe ela representa no mundo real. 
 
 ```
 por exemplo uma classe para pessoa:
-  Pessoa.  
+  Person.  
 
 ```
 ### 4.Formatação
-**4.1** Use 4 espaços para identar.
+**4.1** Use 1 espaços para identar.
 
 ``` C++
     //bom exemplo
@@ -93,13 +93,13 @@ int main() {
 
 ```
 
-**4.3**Linhas devem conter menos que 100 caracteres.
+**4.3**Linhas devem conter até 100 caracteres.
 
 ``` C++
 
 //bom exemplo
 
-if(CollisionManager::instance.verifyCollisionWithGuards(this)) {
+if(collision_manager::instance.verify_collision_with_guards(this)) {
       setEnabled(false);
 }
 
