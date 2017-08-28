@@ -113,9 +113,9 @@ FinishPoint* finishPoint =FinishPoint*)CollisionManager::instance.verifyCollisio
 ```C++
 //bom exemplo
 
-if(finishPoint != NULL) {
-    	if(finishPoint->getAlienNames().find("V") != std::string::npos) {   
-             inPosition = True;
+if(finish_point != NULL) {
+    	if(finish_point->getalien_names().find("V") != std::string::npos) {   
+             in_position = True;
         }
 }
 //exemplo ruim
@@ -223,3 +223,12 @@ if(doorSide.compare ( "DOWN" )  == 0){
      //Author : Barry Oda
     // Date : 05/08/2017
     
+### 7. Padrões GIT
+
+**7.1** Nome da Branch deve seguir o padrão do nome do propietário seguido do estilo que está sendo aplicado
+      
+     //bom exemplo
+renatoStyleSheet
+
+     //mal exemplo
+renato1-1
