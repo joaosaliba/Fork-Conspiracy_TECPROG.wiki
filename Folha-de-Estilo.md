@@ -34,10 +34,10 @@ const double pi = 3.14159;
     private list<Tile> find_connection_step(list<Tile> visited, Tile end_point)
 
     //exemplo ruim
-    private boolean conneceted(player begin)
+    private boolean conneceted(Player begin)
 
  ```
-**3.4** O nome de variavies  deve representar o que ela faz usando um Verbo e sobre que entidade ela faz.
+**3.4** O nome de variáveis deve representar o que ela faz usando um Verbo e sobre que entidade ela faz.
 exemplo  bom 
  
 ```
@@ -59,8 +59,8 @@ por exemplo uma classe para pessoa:
 
 ``` C++
     //bom exemplo
-int main()  {
- if (a == b)  {
+int main() {
+ if (a == b) {
  cout << "They\'re equal!" << endl; 
  } 
  return 0;
