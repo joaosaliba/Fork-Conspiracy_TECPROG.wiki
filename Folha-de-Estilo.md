@@ -100,7 +100,7 @@ int main() {
 //bom exemplo
 
 if(collision_manager::instance.verify_collision_with_guards(this)) {
-      setEnabled(false);
+      set_enabled(false);
 }
 
 //exemplo ruim
@@ -114,7 +114,7 @@ FinishPoint* finishPoint =FinishPoint*)CollisionManager::instance.verifyCollisio
 //bom exemplo
 
 if(finish_point != NULL) {
-    	if(finish_point->getalien_names().find("V") != std::string::npos) {   
+    	if(finish_point->get_alien_names().find("V") != std::string::npos) {   
              in_position = True;
         }
 }
