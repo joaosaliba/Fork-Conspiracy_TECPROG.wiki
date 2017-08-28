@@ -164,12 +164,12 @@ inPosition = True;
 ``` C++
 
     //bom exemplo
-if(doorSide.compare("DOWN")== 0){
+if(doorSide.compare("DOWN") == 0) {
 ...
 }
 
     //exemplo ruim
-if(doorSide.compare ( "DOWN" )  == 0){
+if(doorSide.compare ( "DOWN" )  == 0 ){
 ...
 }
 
