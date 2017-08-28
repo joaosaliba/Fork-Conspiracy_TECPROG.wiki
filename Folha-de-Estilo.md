@@ -31,10 +31,10 @@ const double pi = 3.14159;
 ``` C++
 
     //bom exemplo
-    private List<Tile> findConnectionStep(List<Tile> visited, Tile endPoint)
+    private list<Tile> find_connection_step(list<Tile> visited, Tile end_point)
 
     //exemplo ruim
-    private boolean conneceted(Player begin)
+    private boolean conneceted(player begin)
 
  ```
 **3.4** O nome de variavies  deve representar o que ela faz usando um Verbo e sobre que entidade ela faz.
