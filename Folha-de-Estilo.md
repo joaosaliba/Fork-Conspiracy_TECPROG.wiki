@@ -230,5 +230,12 @@ if(doorSide.compare ( "DOWN" )  == 0){
      //bom exemplo
 renatoStyleSheet
 
-     //mal exemplo
+     //exemplo ruim
 renato1-1
+
+**7.2** Os commits devem seguir o padrão : nome da técnica aplicada + 'in' + nome do arquivo modificado
+
+     //bom exemplo
+style sheet in header
+     //exemplo ruim
+modificando arquivo
