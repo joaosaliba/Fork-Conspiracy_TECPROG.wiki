@@ -14,8 +14,18 @@ No projeto será utilizada a linguagem c++. Como uma boa prática de programaç�
 //exemplo ruim
 	doorEffect = new Audio("assets/sounds/DOOR.wav", "EFFECT", 90);
 ```
+**3.2** Use CamelCase em nome de classes e métodos
+``` C++
+    //bom exemplo
+    void updatePaperQuantity(int newValue)
 
-**3.2** Use SCREAMING_SNAKE_CASE para nomes de constantes;
+    //exemplo ruim
+   void update_paper_quantity(int newValue)
+
+``` 
+
+
+**3.3** Use SCREAMING_SNAKE_CASE para nomes de constantes;
 
 ``` C++
 
@@ -26,7 +36,7 @@ const double pi = 3.14159;
 
 
 ```
-**3.3** O nome do métodos deve representar o que ele faz usando um Verbo.
+**3.4** O nome do métodos deve representar o que ele faz usando um Verbo.
 
 ``` C++
 
@@ -37,7 +47,7 @@ const double pi = 3.14159;
     private boolean conneceted(Player begin)
 
  ```
-**3.4** O nome de variáveis deve representar o que ela faz usando um Verbo e sobre que entidade ela faz.
+**3.5** O nome de variáveis deve representar o que ela faz usando um Verbo e sobre que entidade ela faz.
 exemplo  bom 
  
 ```
@@ -47,7 +57,7 @@ exemplo  bom
   exemplo  cont_person. 
 
 ```
-**3.5** O nome de classes  deve representar que classe ela representa no mundo real. 
+**3.6** O nome de classes  deve representar que classe ela representa no mundo real. 
 
 ```
 por exemplo uma classe para pessoa:
@@ -55,15 +65,15 @@ por exemplo uma classe para pessoa:
 
 ```
 ### 4.Formatação
-**4.1** Use 1 espaços para identar.
+**4.1** Use 1 tab para identar.
 
 ``` C++
     //bom exemplo
 int main() {
- if (a == b) {
- cout << "They\'re equal!" << endl; 
- } 
- return 0;
+    if (a == b) {
+        cout << "They\'re equal!" << endl; 
+    } 
+    return 0;
 }
 
 ``` 
