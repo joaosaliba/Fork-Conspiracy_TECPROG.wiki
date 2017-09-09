@@ -65,7 +65,7 @@ por exemplo uma classe para pessoa:
 
 ```
 ### 4.Formatação
-**4.1** Use 1 tab para identar.
+**4.1** Use 1 tab para identar, ou 2 espaços.
 
 ``` C++
     //bom exemplo
